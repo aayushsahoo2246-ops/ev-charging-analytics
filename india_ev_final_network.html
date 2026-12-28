@@ -1,0 +1,3621 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_128e5064d6879f910412c16645144761 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_128e5064d6879f910412c16645144761" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_128e5064d6879f910412c16645144761 = L.map(
+                "map_128e5064d6879f910412c16645144761",
+                {
+                    center: [22.5937, 78.9629],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_5e211b6d1a79b2f63da10cd2dcb5e67b = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_5e211b6d1a79b2f63da10cd2dcb5e67b.addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_605045a340acb143cb65b153cffd3b21 = L.marker(
+                [28.527350442171276, 77.24234502869457],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_f87a26f8c6de88425a14793e874b9ed9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_39902c96061bf3c5cb61cf3a25567dcf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_64bd9920a99fd43ec67d6f37bf6962df = $(`<div id="html_64bd9920a99fd43ec67d6f37bf6962df" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #1</b><br>Lat: 28.5274, Lon: 77.2423</div>`)[0];
+                popup_39902c96061bf3c5cb61cf3a25567dcf.setContent(html_64bd9920a99fd43ec67d6f37bf6962df);
+            
+        
+
+        marker_605045a340acb143cb65b153cffd3b21.bindPopup(popup_39902c96061bf3c5cb61cf3a25567dcf)
+        ;
+
+        
+    
+    
+                marker_605045a340acb143cb65b153cffd3b21.setIcon(icon_f87a26f8c6de88425a14793e874b9ed9);
+            
+    
+            var circle_bd5097663f86990ee1e1e15ed5829e6d = L.circle(
+                [28.527350442171276, 77.24234502869457],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_90ea295989bae0401c569721249c52f8 = L.marker(
+                [25.614152693633635, 82.47726060150748],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_d8b8e30bdcab9c90c734e0482c579709 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c544243731a0ca18179755679a3ccd60 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b5fbc20d2c6cd6285f669b806006b22d = $(`<div id="html_b5fbc20d2c6cd6285f669b806006b22d" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #2</b><br>Lat: 25.6142, Lon: 82.4773</div>`)[0];
+                popup_c544243731a0ca18179755679a3ccd60.setContent(html_b5fbc20d2c6cd6285f669b806006b22d);
+            
+        
+
+        marker_90ea295989bae0401c569721249c52f8.bindPopup(popup_c544243731a0ca18179755679a3ccd60)
+        ;
+
+        
+    
+    
+                marker_90ea295989bae0401c569721249c52f8.setIcon(icon_d8b8e30bdcab9c90c734e0482c579709);
+            
+    
+            var circle_cc4b5b703bf498ee8867f1298702ab8d = L.circle(
+                [25.614152693633635, 82.47726060150748],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_58b2695d2775000fb434f6d5ca7e30e8 = L.marker(
+                [27.08256333088839, 72.98732900568861],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_6652f10a6670ff38c05d19b6f7b4fd3a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1126a491020039ee016ef0faba7419e6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7aeee2e63432334c7805f96f0be71ce0 = $(`<div id="html_7aeee2e63432334c7805f96f0be71ce0" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #3</b><br>Lat: 27.0826, Lon: 72.9873</div>`)[0];
+                popup_1126a491020039ee016ef0faba7419e6.setContent(html_7aeee2e63432334c7805f96f0be71ce0);
+            
+        
+
+        marker_58b2695d2775000fb434f6d5ca7e30e8.bindPopup(popup_1126a491020039ee016ef0faba7419e6)
+        ;
+
+        
+    
+    
+                marker_58b2695d2775000fb434f6d5ca7e30e8.setIcon(icon_6652f10a6670ff38c05d19b6f7b4fd3a);
+            
+    
+            var circle_70fc7d0b2e2f4302b22258688e979783 = L.circle(
+                [27.08256333088839, 72.98732900568861],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_af5f2d1514c51425c4f0ba78bc9be4e2 = L.marker(
+                [26.890557989776955, 79.43196896773985],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_c0697a77f5bb7bed2b031d02a5e84ac5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d4e47f2007113b008c3de5ef2bef685e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2a9046701503021a5107624bcb813b39 = $(`<div id="html_2a9046701503021a5107624bcb813b39" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #4</b><br>Lat: 26.8906, Lon: 79.4320</div>`)[0];
+                popup_d4e47f2007113b008c3de5ef2bef685e.setContent(html_2a9046701503021a5107624bcb813b39);
+            
+        
+
+        marker_af5f2d1514c51425c4f0ba78bc9be4e2.bindPopup(popup_d4e47f2007113b008c3de5ef2bef685e)
+        ;
+
+        
+    
+    
+                marker_af5f2d1514c51425c4f0ba78bc9be4e2.setIcon(icon_c0697a77f5bb7bed2b031d02a5e84ac5);
+            
+    
+            var circle_5c6ed69c0b04564be71c45cce5367555 = L.circle(
+                [26.890557989776955, 79.43196896773985],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_ab7884db12bbc75030a10be4e61d0e47 = L.marker(
+                [30.75992688532292, 77.37880643746458],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_c8fff1632342a80e38e46a179e9737e2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5009474c4a57c6f8afe2f59ba940a0a0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_954580646a699f8148cbc099e404575e = $(`<div id="html_954580646a699f8148cbc099e404575e" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #5</b><br>Lat: 30.7599, Lon: 77.3788</div>`)[0];
+                popup_5009474c4a57c6f8afe2f59ba940a0a0.setContent(html_954580646a699f8148cbc099e404575e);
+            
+        
+
+        marker_ab7884db12bbc75030a10be4e61d0e47.bindPopup(popup_5009474c4a57c6f8afe2f59ba940a0a0)
+        ;
+
+        
+    
+    
+                marker_ab7884db12bbc75030a10be4e61d0e47.setIcon(icon_c8fff1632342a80e38e46a179e9737e2);
+            
+    
+            var circle_afad78e1e89a7a97ebe46b48d14d290a = L.circle(
+                [30.75992688532292, 77.37880643746458],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_fd70758ea137c45d317c1ab02dcc38b9 = L.marker(
+                [31.10539134071786, 75.50028719733862],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_d1b08ef4ef5b82ef785b37e02281ca6f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b6d2c5ec24f97f25546141d6c0dbb4eb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1133121adcbea1cde65f4ddfeedbdf33 = $(`<div id="html_1133121adcbea1cde65f4ddfeedbdf33" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #6</b><br>Lat: 31.1054, Lon: 75.5003</div>`)[0];
+                popup_b6d2c5ec24f97f25546141d6c0dbb4eb.setContent(html_1133121adcbea1cde65f4ddfeedbdf33);
+            
+        
+
+        marker_fd70758ea137c45d317c1ab02dcc38b9.bindPopup(popup_b6d2c5ec24f97f25546141d6c0dbb4eb)
+        ;
+
+        
+    
+    
+                marker_fd70758ea137c45d317c1ab02dcc38b9.setIcon(icon_d1b08ef4ef5b82ef785b37e02281ca6f);
+            
+    
+            var circle_e9d137bfd4071e4e31a99fa90db43047 = L.circle(
+                [31.10539134071786, 75.50028719733862],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_7fbba868381f5326812fe2f8f35d43f0 = L.marker(
+                [25.15773472630174, 84.79062131252634],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_ce68418e189175c00b93cb91081171d2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4aef087576e49aca56b37d783314d12a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_77337ef47dc734bbbf7a447350701c3a = $(`<div id="html_77337ef47dc734bbbf7a447350701c3a" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #7</b><br>Lat: 25.1577, Lon: 84.7906</div>`)[0];
+                popup_4aef087576e49aca56b37d783314d12a.setContent(html_77337ef47dc734bbbf7a447350701c3a);
+            
+        
+
+        marker_7fbba868381f5326812fe2f8f35d43f0.bindPopup(popup_4aef087576e49aca56b37d783314d12a)
+        ;
+
+        
+    
+    
+                marker_7fbba868381f5326812fe2f8f35d43f0.setIcon(icon_ce68418e189175c00b93cb91081171d2);
+            
+    
+            var circle_615f211407170b98607d25423da7da30 = L.circle(
+                [25.15773472630174, 84.79062131252634],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_44b7833f593b00f63654ad42d963160b = L.marker(
+                [24.906111515586716, 74.48406990356143],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_fa46b0188ed14467c32f747edc37e212 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1f0e3ee52795313ce56520ba7ae521ec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_42cb6a0dab1c09f3907c57f90ed12fb5 = $(`<div id="html_42cb6a0dab1c09f3907c57f90ed12fb5" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #8</b><br>Lat: 24.9061, Lon: 74.4841</div>`)[0];
+                popup_1f0e3ee52795313ce56520ba7ae521ec.setContent(html_42cb6a0dab1c09f3907c57f90ed12fb5);
+            
+        
+
+        marker_44b7833f593b00f63654ad42d963160b.bindPopup(popup_1f0e3ee52795313ce56520ba7ae521ec)
+        ;
+
+        
+    
+    
+                marker_44b7833f593b00f63654ad42d963160b.setIcon(icon_fa46b0188ed14467c32f747edc37e212);
+            
+    
+            var circle_23bbd24ebae5cba2abdfa5dfe56f2c93 = L.circle(
+                [24.906111515586716, 74.48406990356143],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_298830358efcda8cd117d5d190ff3585 = L.marker(
+                [27.229697606811268, 75.64076971984767],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_6891882b64251a7a0f92e090f6c10ec6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1b10527401ef907e315fb71cb59833bc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d8a55aadf232d8a1c2f354cef0d41f37 = $(`<div id="html_d8a55aadf232d8a1c2f354cef0d41f37" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #9</b><br>Lat: 27.2297, Lon: 75.6408</div>`)[0];
+                popup_1b10527401ef907e315fb71cb59833bc.setContent(html_d8a55aadf232d8a1c2f354cef0d41f37);
+            
+        
+
+        marker_298830358efcda8cd117d5d190ff3585.bindPopup(popup_1b10527401ef907e315fb71cb59833bc)
+        ;
+
+        
+    
+    
+                marker_298830358efcda8cd117d5d190ff3585.setIcon(icon_6891882b64251a7a0f92e090f6c10ec6);
+            
+    
+            var circle_b53366dbc3e28ee8844938314861c28e = L.circle(
+                [27.229697606811268, 75.64076971984767],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_82e0a1b5d3d2275e108225c399cbe3d5 = L.marker(
+                [25.628557989755905, 78.27241925372817],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_01461c8bbb2a2a8b43fc857c7430bb3e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_96d77084d5157194a5c69b76dd6166f3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9f4b21d5a0d7a077516d3b3bb0b490e7 = $(`<div id="html_9f4b21d5a0d7a077516d3b3bb0b490e7" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #10</b><br>Lat: 25.6286, Lon: 78.2724</div>`)[0];
+                popup_96d77084d5157194a5c69b76dd6166f3.setContent(html_9f4b21d5a0d7a077516d3b3bb0b490e7);
+            
+        
+
+        marker_82e0a1b5d3d2275e108225c399cbe3d5.bindPopup(popup_96d77084d5157194a5c69b76dd6166f3)
+        ;
+
+        
+    
+    
+                marker_82e0a1b5d3d2275e108225c399cbe3d5.setIcon(icon_01461c8bbb2a2a8b43fc857c7430bb3e);
+            
+    
+            var circle_e22d2655a8bcb4ed43cddf97c01e96b2 = L.circle(
+                [25.628557989755905, 78.27241925372817],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_9e404fe52b55a2837df5bfb121c84875 = L.marker(
+                [27.479632981447065, 80.16745900745636],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_2cda2f80bbc9c59df3ffec2bfec465ca = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6ab94e739e4bcb598e835575590c1802 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_84b67e5841e13321481d4e9914a902e8 = $(`<div id="html_84b67e5841e13321481d4e9914a902e8" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #11</b><br>Lat: 27.4796, Lon: 80.1675</div>`)[0];
+                popup_6ab94e739e4bcb598e835575590c1802.setContent(html_84b67e5841e13321481d4e9914a902e8);
+            
+        
+
+        marker_9e404fe52b55a2837df5bfb121c84875.bindPopup(popup_6ab94e739e4bcb598e835575590c1802)
+        ;
+
+        
+    
+    
+                marker_9e404fe52b55a2837df5bfb121c84875.setIcon(icon_2cda2f80bbc9c59df3ffec2bfec465ca);
+            
+    
+            var circle_9e2b89e4718bbbe6a0e764acedaa7f34 = L.circle(
+                [27.479632981447065, 80.16745900745636],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_1f4a9adfaf9b819953df0f221baeb719 = L.marker(
+                [28.728781894409387, 77.13125721816267],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_b2cc276dac388e5d1e372b7f31d59425 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bbe9d4f7c44e0903de24ef4636ebacce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a6bddc7169b3bd1b36a61e0a2918040b = $(`<div id="html_a6bddc7169b3bd1b36a61e0a2918040b" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #12</b><br>Lat: 28.7288, Lon: 77.1313</div>`)[0];
+                popup_bbe9d4f7c44e0903de24ef4636ebacce.setContent(html_a6bddc7169b3bd1b36a61e0a2918040b);
+            
+        
+
+        marker_1f4a9adfaf9b819953df0f221baeb719.bindPopup(popup_bbe9d4f7c44e0903de24ef4636ebacce)
+        ;
+
+        
+    
+    
+                marker_1f4a9adfaf9b819953df0f221baeb719.setIcon(icon_b2cc276dac388e5d1e372b7f31d59425);
+            
+    
+            var circle_15a646c813d285c936e6b7cda1ba39d7 = L.circle(
+                [28.728781894409387, 77.13125721816267],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_03a1e73349d51a7f0aca9fc8be4f1939 = L.marker(
+                [28.61668743213892, 77.04664422924026],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_17275912a508abc51a41c6d0d110669f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_909cd954097281439206cd7aa1ce3edd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ce0b56ae20564fe17f038714cce016b0 = $(`<div id="html_ce0b56ae20564fe17f038714cce016b0" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #13</b><br>Lat: 28.6167, Lon: 77.0466</div>`)[0];
+                popup_909cd954097281439206cd7aa1ce3edd.setContent(html_ce0b56ae20564fe17f038714cce016b0);
+            
+        
+
+        marker_03a1e73349d51a7f0aca9fc8be4f1939.bindPopup(popup_909cd954097281439206cd7aa1ce3edd)
+        ;
+
+        
+    
+    
+                marker_03a1e73349d51a7f0aca9fc8be4f1939.setIcon(icon_17275912a508abc51a41c6d0d110669f);
+            
+    
+            var circle_98c38df5611643206ae77ae58daffda7 = L.circle(
+                [28.61668743213892, 77.04664422924026],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_7070b570a099c8ac1c0f2f5c3d0a6a8c = L.marker(
+                [28.67104020958331, 77.27797581871899],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_1ce85f7d79a080061782a73e1fe5a085 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_23a0ce59614529bd8e9d3207bb13d992 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_993e6f620964ee950e30085929dafb7b = $(`<div id="html_993e6f620964ee950e30085929dafb7b" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #14</b><br>Lat: 28.6710, Lon: 77.2780</div>`)[0];
+                popup_23a0ce59614529bd8e9d3207bb13d992.setContent(html_993e6f620964ee950e30085929dafb7b);
+            
+        
+
+        marker_7070b570a099c8ac1c0f2f5c3d0a6a8c.bindPopup(popup_23a0ce59614529bd8e9d3207bb13d992)
+        ;
+
+        
+    
+    
+                marker_7070b570a099c8ac1c0f2f5c3d0a6a8c.setIcon(icon_1ce85f7d79a080061782a73e1fe5a085);
+            
+    
+            var circle_007f87aaca26ce6de223a0ce3db28630 = L.circle(
+                [28.67104020958331, 77.27797581871899],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_042a0fbe76c717afaad395b3e5a0a631 = L.marker(
+                [27.602075245945503, 72.35187228914864],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_6f5642cee909d248c2b1ce4223666098 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_568261592e714ab6fdfce19ebe75d9cc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7b3b73515038fe432f2006536181b067 = $(`<div id="html_7b3b73515038fe432f2006536181b067" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #15</b><br>Lat: 27.6021, Lon: 72.3519</div>`)[0];
+                popup_568261592e714ab6fdfce19ebe75d9cc.setContent(html_7b3b73515038fe432f2006536181b067);
+            
+        
+
+        marker_042a0fbe76c717afaad395b3e5a0a631.bindPopup(popup_568261592e714ab6fdfce19ebe75d9cc)
+        ;
+
+        
+    
+    
+                marker_042a0fbe76c717afaad395b3e5a0a631.setIcon(icon_6f5642cee909d248c2b1ce4223666098);
+            
+    
+            var circle_e8c5d2497874547ea7c9aaba69a300d9 = L.circle(
+                [27.602075245945503, 72.35187228914864],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_e7ce6e5b6cd9cca330b7f07cc7305d3d = L.marker(
+                [26.14890421321459, 82.8792142001912],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_4e7c6007d0d169decbce3a9d8a1c2405 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_56266ddc443fc88f7214a325278c01c6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0855ddd9e71c4088947f4ea03a5a1ba8 = $(`<div id="html_0855ddd9e71c4088947f4ea03a5a1ba8" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #16</b><br>Lat: 26.1489, Lon: 82.8792</div>`)[0];
+                popup_56266ddc443fc88f7214a325278c01c6.setContent(html_0855ddd9e71c4088947f4ea03a5a1ba8);
+            
+        
+
+        marker_e7ce6e5b6cd9cca330b7f07cc7305d3d.bindPopup(popup_56266ddc443fc88f7214a325278c01c6)
+        ;
+
+        
+    
+    
+                marker_e7ce6e5b6cd9cca330b7f07cc7305d3d.setIcon(icon_4e7c6007d0d169decbce3a9d8a1c2405);
+            
+    
+            var circle_de0503559b5c81d9ee01c29212890453 = L.circle(
+                [26.14890421321459, 82.8792142001912],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_97b623dce4a1a67972b2a504c7c06cb5 = L.marker(
+                [30.204695954137268, 77.75106193017763],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_5a8cdc111c7bb4d3b3362b70010816c6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_020833eab53615c472e10179ce5537c3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e910da07a80ac33beee211a03b6bcafb = $(`<div id="html_e910da07a80ac33beee211a03b6bcafb" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #17</b><br>Lat: 30.2047, Lon: 77.7511</div>`)[0];
+                popup_020833eab53615c472e10179ce5537c3.setContent(html_e910da07a80ac33beee211a03b6bcafb);
+            
+        
+
+        marker_97b623dce4a1a67972b2a504c7c06cb5.bindPopup(popup_020833eab53615c472e10179ce5537c3)
+        ;
+
+        
+    
+    
+                marker_97b623dce4a1a67972b2a504c7c06cb5.setIcon(icon_5a8cdc111c7bb4d3b3362b70010816c6);
+            
+    
+            var circle_81fe8472f1def40d8c77d00283146771 = L.circle(
+                [30.204695954137268, 77.75106193017763],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_22900316e7a601e36b6c8f9ca17520d2 = L.marker(
+                [27.732358807664564, 80.8377278400004],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_68c65cab5605f39c9dfd2c8ff90b9bd1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4b5100dcb9486002b4620dd088572f40 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f5d96caaf3550f71f2916eda9c366d20 = $(`<div id="html_f5d96caaf3550f71f2916eda9c366d20" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #18</b><br>Lat: 27.7324, Lon: 80.8377</div>`)[0];
+                popup_4b5100dcb9486002b4620dd088572f40.setContent(html_f5d96caaf3550f71f2916eda9c366d20);
+            
+        
+
+        marker_22900316e7a601e36b6c8f9ca17520d2.bindPopup(popup_4b5100dcb9486002b4620dd088572f40)
+        ;
+
+        
+    
+    
+                marker_22900316e7a601e36b6c8f9ca17520d2.setIcon(icon_68c65cab5605f39c9dfd2c8ff90b9bd1);
+            
+    
+            var circle_c17202f953c83898c0e241fa856c28ce = L.circle(
+                [27.732358807664564, 80.8377278400004],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_fdd84bbb079df775b74620685b9dbac7 = L.marker(
+                [25.234732243040998, 85.47625253964802],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_4d459a157b7a0a127d368c538bd5321a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_749565f6680c0337ea135923cf3e0054 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6689994f2fb941fb0376397acecdfdf5 = $(`<div id="html_6689994f2fb941fb0376397acecdfdf5" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #19</b><br>Lat: 25.2347, Lon: 85.4763</div>`)[0];
+                popup_749565f6680c0337ea135923cf3e0054.setContent(html_6689994f2fb941fb0376397acecdfdf5);
+            
+        
+
+        marker_fdd84bbb079df775b74620685b9dbac7.bindPopup(popup_749565f6680c0337ea135923cf3e0054)
+        ;
+
+        
+    
+    
+                marker_fdd84bbb079df775b74620685b9dbac7.setIcon(icon_4d459a157b7a0a127d368c538bd5321a);
+            
+    
+            var circle_73aa4e1a65c5b5816b99bbf49b351ffe = L.circle(
+                [25.234732243040998, 85.47625253964802],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_6bc90e2e9474701b9b86559a720c9515 = L.marker(
+                [26.69091929885894, 75.87508510985506],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_86ba8ac427cd6e54f209020389d33512 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d29674d3e413e8c4f83ed1e371d3010b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a3efd3a9102ba731b3d5fce4586d947e = $(`<div id="html_a3efd3a9102ba731b3d5fce4586d947e" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #20</b><br>Lat: 26.6909, Lon: 75.8751</div>`)[0];
+                popup_d29674d3e413e8c4f83ed1e371d3010b.setContent(html_a3efd3a9102ba731b3d5fce4586d947e);
+            
+        
+
+        marker_6bc90e2e9474701b9b86559a720c9515.bindPopup(popup_d29674d3e413e8c4f83ed1e371d3010b)
+        ;
+
+        
+    
+    
+                marker_6bc90e2e9474701b9b86559a720c9515.setIcon(icon_86ba8ac427cd6e54f209020389d33512);
+            
+    
+            var circle_4603a128fb1aef0b289a3c56175b925f = L.circle(
+                [26.69091929885894, 75.87508510985506],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_c4b2062b336c067b0d74ed8dc2c6a4a3 = L.marker(
+                [26.264973882717147, 78.31414405772804],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_eea61e3c6208c6f034f3d81fc0c167da = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b7c56c090c388216ae2406ecb6298559 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7e42a3c230093430d4e7116ceca2839c = $(`<div id="html_7e42a3c230093430d4e7116ceca2839c" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #21</b><br>Lat: 26.2650, Lon: 78.3141</div>`)[0];
+                popup_b7c56c090c388216ae2406ecb6298559.setContent(html_7e42a3c230093430d4e7116ceca2839c);
+            
+        
+
+        marker_c4b2062b336c067b0d74ed8dc2c6a4a3.bindPopup(popup_b7c56c090c388216ae2406ecb6298559)
+        ;
+
+        
+    
+    
+                marker_c4b2062b336c067b0d74ed8dc2c6a4a3.setIcon(icon_eea61e3c6208c6f034f3d81fc0c167da);
+            
+    
+            var circle_475829e679ba5f1faafb580ca4b1b99e = L.circle(
+                [26.264973882717147, 78.31414405772804],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_68459577be4dc0982b3fc9ef397e3c25 = L.marker(
+                [25.66097012360324, 83.36728439033915],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_6d30d7288c7fb0459541012441183709 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d66130112b6962ed80c5b56e83d3f7a3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bbb22edd9935a1b342e7940b88dc374f = $(`<div id="html_bbb22edd9935a1b342e7940b88dc374f" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #22</b><br>Lat: 25.6610, Lon: 83.3673</div>`)[0];
+                popup_d66130112b6962ed80c5b56e83d3f7a3.setContent(html_bbb22edd9935a1b342e7940b88dc374f);
+            
+        
+
+        marker_68459577be4dc0982b3fc9ef397e3c25.bindPopup(popup_d66130112b6962ed80c5b56e83d3f7a3)
+        ;
+
+        
+    
+    
+                marker_68459577be4dc0982b3fc9ef397e3c25.setIcon(icon_6d30d7288c7fb0459541012441183709);
+            
+    
+            var circle_34ff9afce95a435cf8c9c4ab69a80785 = L.circle(
+                [25.66097012360324, 83.36728439033915],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_111ff7ae5c81d2a9f167dac754baa4c8 = L.marker(
+                [22.45249482237326, 76.23355451093262],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_71d4a01e4938a459bc3692d3236becca = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6ba813674bb44145323049dd909d864b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_97b55c2e3489d8ba4e57a8cb57039a59 = $(`<div id="html_97b55c2e3489d8ba4e57a8cb57039a59" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #23</b><br>Lat: 22.4525, Lon: 76.2336</div>`)[0];
+                popup_6ba813674bb44145323049dd909d864b.setContent(html_97b55c2e3489d8ba4e57a8cb57039a59);
+            
+        
+
+        marker_111ff7ae5c81d2a9f167dac754baa4c8.bindPopup(popup_6ba813674bb44145323049dd909d864b)
+        ;
+
+        
+    
+    
+                marker_111ff7ae5c81d2a9f167dac754baa4c8.setIcon(icon_71d4a01e4938a459bc3692d3236becca);
+            
+    
+            var circle_2650da416f2616ea802e78e02bd089ba = L.circle(
+                [22.45249482237326, 76.23355451093262],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_28dedc20077b0b3f3d5f68469ff92347 = L.marker(
+                [18.816716939714752, 73.42195014147522],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_24742a74bd3f4dd0b3a4586815d5c428 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_52601ce018033f3002b7ac589ea3a979 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5132f8dc089fc0c29013bab76404f506 = $(`<div id="html_5132f8dc089fc0c29013bab76404f506" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #24</b><br>Lat: 18.8167, Lon: 73.4220</div>`)[0];
+                popup_52601ce018033f3002b7ac589ea3a979.setContent(html_5132f8dc089fc0c29013bab76404f506);
+            
+        
+
+        marker_28dedc20077b0b3f3d5f68469ff92347.bindPopup(popup_52601ce018033f3002b7ac589ea3a979)
+        ;
+
+        
+    
+    
+                marker_28dedc20077b0b3f3d5f68469ff92347.setIcon(icon_24742a74bd3f4dd0b3a4586815d5c428);
+            
+    
+            var circle_4178e4bbb5bef5051b861ff629947d5b = L.circle(
+                [18.816716939714752, 73.42195014147522],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_fc873e114923436bbe033cab8dc0bff1 = L.marker(
+                [22.426431509436203, 72.77850539662406],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_3eaa04849f03185b196e42b3a7b8a63a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fc3dd862722e041ebca58c1c25ae43b7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fa04594e03577ee282ddf877b3239a37 = $(`<div id="html_fa04594e03577ee282ddf877b3239a37" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #25</b><br>Lat: 22.4264, Lon: 72.7785</div>`)[0];
+                popup_fc3dd862722e041ebca58c1c25ae43b7.setContent(html_fa04594e03577ee282ddf877b3239a37);
+            
+        
+
+        marker_fc873e114923436bbe033cab8dc0bff1.bindPopup(popup_fc3dd862722e041ebca58c1c25ae43b7)
+        ;
+
+        
+    
+    
+                marker_fc873e114923436bbe033cab8dc0bff1.setIcon(icon_3eaa04849f03185b196e42b3a7b8a63a);
+            
+    
+            var circle_15dda35c060532aa14bc625449a028cd = L.circle(
+                [22.426431509436203, 72.77850539662406],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_86c4018f3fefc59c0d2e07124872a6c6 = L.marker(
+                [19.76191580617229, 74.4442861170957],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_4103a89f9bc439452d1bea1a9c0d0348 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7ea63c58941126497e75ce5477e003ce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b59292e669ba5d85643f3a0be2262ee5 = $(`<div id="html_b59292e669ba5d85643f3a0be2262ee5" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #26</b><br>Lat: 19.7619, Lon: 74.4443</div>`)[0];
+                popup_7ea63c58941126497e75ce5477e003ce.setContent(html_b59292e669ba5d85643f3a0be2262ee5);
+            
+        
+
+        marker_86c4018f3fefc59c0d2e07124872a6c6.bindPopup(popup_7ea63c58941126497e75ce5477e003ce)
+        ;
+
+        
+    
+    
+                marker_86c4018f3fefc59c0d2e07124872a6c6.setIcon(icon_4103a89f9bc439452d1bea1a9c0d0348);
+            
+    
+            var circle_cdf9a9db87990c98143dd3594d4fb28c = L.circle(
+                [19.76191580617229, 74.4442861170957],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_de3c939a6cad35bcdb8aaab126bec4e1 = L.marker(
+                [15.531352940000001, 73.82865127333334],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_822e9e89d709e99983a0e8845786f295 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_63f6a5c9d57657b994e5e2946dcfffe0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_51f6e59dd2b2856cbb101e67d6f56ebb = $(`<div id="html_51f6e59dd2b2856cbb101e67d6f56ebb" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #27</b><br>Lat: 15.5314, Lon: 73.8287</div>`)[0];
+                popup_63f6a5c9d57657b994e5e2946dcfffe0.setContent(html_51f6e59dd2b2856cbb101e67d6f56ebb);
+            
+        
+
+        marker_de3c939a6cad35bcdb8aaab126bec4e1.bindPopup(popup_63f6a5c9d57657b994e5e2946dcfffe0)
+        ;
+
+        
+    
+    
+                marker_de3c939a6cad35bcdb8aaab126bec4e1.setIcon(icon_822e9e89d709e99983a0e8845786f295);
+            
+    
+            var circle_5c9233aa65d51a2e15070f62910d517e = L.circle(
+                [15.531352940000001, 73.82865127333334],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_95de6d73d7552e314f8812cee2e8adfb = L.marker(
+                [24.443525047010194, 74.68454220039081],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_2645bbae253737f43fb92fe22d603203 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a4c726c69a651d29ef2010344d9e7725 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4edf350c92f95f1a3f9bad8c83aec985 = $(`<div id="html_4edf350c92f95f1a3f9bad8c83aec985" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #28</b><br>Lat: 24.4435, Lon: 74.6845</div>`)[0];
+                popup_a4c726c69a651d29ef2010344d9e7725.setContent(html_4edf350c92f95f1a3f9bad8c83aec985);
+            
+        
+
+        marker_95de6d73d7552e314f8812cee2e8adfb.bindPopup(popup_a4c726c69a651d29ef2010344d9e7725)
+        ;
+
+        
+    
+    
+                marker_95de6d73d7552e314f8812cee2e8adfb.setIcon(icon_2645bbae253737f43fb92fe22d603203);
+            
+    
+            var circle_762074298ed0b101c5e3abd7d753fa88 = L.circle(
+                [24.443525047010194, 74.68454220039081],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_71e0d61593f00579e8c69cf4b27735bb = L.marker(
+                [21.813858601641428, 72.40659717697878],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_f705bd8ce7af40c5147a4404e2e15447 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_074c94baade2ab68891dd56cf3b1489a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3df2a8d2d2394c3d09f926b6676ab8bf = $(`<div id="html_3df2a8d2d2394c3d09f926b6676ab8bf" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #29</b><br>Lat: 21.8139, Lon: 72.4066</div>`)[0];
+                popup_074c94baade2ab68891dd56cf3b1489a.setContent(html_3df2a8d2d2394c3d09f926b6676ab8bf);
+            
+        
+
+        marker_71e0d61593f00579e8c69cf4b27735bb.bindPopup(popup_074c94baade2ab68891dd56cf3b1489a)
+        ;
+
+        
+    
+    
+                marker_71e0d61593f00579e8c69cf4b27735bb.setIcon(icon_f705bd8ce7af40c5147a4404e2e15447);
+            
+    
+            var circle_ac90e9bed59a60780801eae9f9cdf9cd = L.circle(
+                [21.813858601641428, 72.40659717697878],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_b38418e1e6152c512b9cc94e6343067a = L.marker(
+                [23.525030307212983, 76.66984827137897],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_cb78048db4ebcef8d44652f60a53cf36 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_312dad49020a1ff1393538315135e46e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_012ac37300e0e326d50f5b1384e6e02a = $(`<div id="html_012ac37300e0e326d50f5b1384e6e02a" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #30</b><br>Lat: 23.5250, Lon: 76.6698</div>`)[0];
+                popup_312dad49020a1ff1393538315135e46e.setContent(html_012ac37300e0e326d50f5b1384e6e02a);
+            
+        
+
+        marker_b38418e1e6152c512b9cc94e6343067a.bindPopup(popup_312dad49020a1ff1393538315135e46e)
+        ;
+
+        
+    
+    
+                marker_b38418e1e6152c512b9cc94e6343067a.setIcon(icon_cb78048db4ebcef8d44652f60a53cf36);
+            
+    
+            var circle_2ba613443ff8596cce8b39383bb21fde = L.circle(
+                [23.525030307212983, 76.66984827137897],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_8480146f8be1f5b5c51beb2172e99b0d = L.marker(
+                [22.941283065517396, 76.6411231873519],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_79df62120023d5fc66de1962c69298f6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7ef362e35eac5a260f3145a909532910 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_47729853cbaa766f50a711b46be2bb83 = $(`<div id="html_47729853cbaa766f50a711b46be2bb83" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #31</b><br>Lat: 22.9413, Lon: 76.6411</div>`)[0];
+                popup_7ef362e35eac5a260f3145a909532910.setContent(html_47729853cbaa766f50a711b46be2bb83);
+            
+        
+
+        marker_8480146f8be1f5b5c51beb2172e99b0d.bindPopup(popup_7ef362e35eac5a260f3145a909532910)
+        ;
+
+        
+    
+    
+                marker_8480146f8be1f5b5c51beb2172e99b0d.setIcon(icon_79df62120023d5fc66de1962c69298f6);
+            
+    
+            var circle_ac627b01acdcbaf0b53c0db7b3f2f98a = L.circle(
+                [22.941283065517396, 76.6411231873519],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_36a09fb020ff578aad868595a89a49e5 = L.marker(
+                [19.84083574532162, 75.02379190475165],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_c6949e662efef1cdbcb4ee17b4f58cac = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b69b1fd4ffe9a2e6c9cc5b3d89dc1592 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_daf0290a4b84640484c9a275fc852b8b = $(`<div id="html_daf0290a4b84640484c9a275fc852b8b" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #32</b><br>Lat: 19.8408, Lon: 75.0238</div>`)[0];
+                popup_b69b1fd4ffe9a2e6c9cc5b3d89dc1592.setContent(html_daf0290a4b84640484c9a275fc852b8b);
+            
+        
+
+        marker_36a09fb020ff578aad868595a89a49e5.bindPopup(popup_b69b1fd4ffe9a2e6c9cc5b3d89dc1592)
+        ;
+
+        
+    
+    
+                marker_36a09fb020ff578aad868595a89a49e5.setIcon(icon_c6949e662efef1cdbcb4ee17b4f58cac);
+            
+    
+            var circle_433c927f4de82b9595e5d02c77110ca1 = L.circle(
+                [19.84083574532162, 75.02379190475165],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_e5cc83d11957ad63b112b6f0b12c8891 = L.marker(
+                [19.15769111866232, 72.5845446093334],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_14089ca23922561ed72cfd603c8ed9a8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8a70231d669b0a4524f178758b00c970 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_24485293a39a3c7a788db292aac4c1e7 = $(`<div id="html_24485293a39a3c7a788db292aac4c1e7" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #33</b><br>Lat: 19.1577, Lon: 72.5845</div>`)[0];
+                popup_8a70231d669b0a4524f178758b00c970.setContent(html_24485293a39a3c7a788db292aac4c1e7);
+            
+        
+
+        marker_e5cc83d11957ad63b112b6f0b12c8891.bindPopup(popup_8a70231d669b0a4524f178758b00c970)
+        ;
+
+        
+    
+    
+                marker_e5cc83d11957ad63b112b6f0b12c8891.setIcon(icon_14089ca23922561ed72cfd603c8ed9a8);
+            
+    
+            var circle_522b187530979372f9309800e443d172 = L.circle(
+                [19.15769111866232, 72.5845446093334],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_2a189a6b8cc366332f82c000e906c1c4 = L.marker(
+                [22.846932389380402, 72.46045857967275],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_9442a8da549f8ec73581ccf110d65c84 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_94e2f05d12a1fbf0678a25eb55991b34 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6de21a5bd32b3bd9ea766e8cb8022113 = $(`<div id="html_6de21a5bd32b3bd9ea766e8cb8022113" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #34</b><br>Lat: 22.8469, Lon: 72.4605</div>`)[0];
+                popup_94e2f05d12a1fbf0678a25eb55991b34.setContent(html_6de21a5bd32b3bd9ea766e8cb8022113);
+            
+        
+
+        marker_2a189a6b8cc366332f82c000e906c1c4.bindPopup(popup_94e2f05d12a1fbf0678a25eb55991b34)
+        ;
+
+        
+    
+    
+                marker_2a189a6b8cc366332f82c000e906c1c4.setIcon(icon_9442a8da549f8ec73581ccf110d65c84);
+            
+    
+            var circle_1062bb45746400a3d8cee25572b645b1 = L.circle(
+                [22.846932389380402, 72.46045857967275],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_cf81fb11e3f11f6880571ef5d2839d54 = L.marker(
+                [18.5593963205761, 72.97038627841945],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_7a2db494c7a5d9f1414653b14d8a2204 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_65d9b1e9180e34558f12dbe18acd8fe2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b297fc4bbd5d3578e82d5ad385909c0 = $(`<div id="html_3b297fc4bbd5d3578e82d5ad385909c0" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #35</b><br>Lat: 18.5594, Lon: 72.9704</div>`)[0];
+                popup_65d9b1e9180e34558f12dbe18acd8fe2.setContent(html_3b297fc4bbd5d3578e82d5ad385909c0);
+            
+        
+
+        marker_cf81fb11e3f11f6880571ef5d2839d54.bindPopup(popup_65d9b1e9180e34558f12dbe18acd8fe2)
+        ;
+
+        
+    
+    
+                marker_cf81fb11e3f11f6880571ef5d2839d54.setIcon(icon_7a2db494c7a5d9f1414653b14d8a2204);
+            
+    
+            var circle_d57ce31b21868b32628a508245893ed6 = L.circle(
+                [18.5593963205761, 72.97038627841945],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_370c69d9199da98822437633c806752f = L.marker(
+                [20.495085967138486, 74.62066054760207],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_65d050e8db53d3537f0545ccd39efc5d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4164d979f71b956aa0abdc48fa7b3ef8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_776089974b2fd0b51d1c475d4db3e16b = $(`<div id="html_776089974b2fd0b51d1c475d4db3e16b" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #36</b><br>Lat: 20.4951, Lon: 74.6207</div>`)[0];
+                popup_4164d979f71b956aa0abdc48fa7b3ef8.setContent(html_776089974b2fd0b51d1c475d4db3e16b);
+            
+        
+
+        marker_370c69d9199da98822437633c806752f.bindPopup(popup_4164d979f71b956aa0abdc48fa7b3ef8)
+        ;
+
+        
+    
+    
+                marker_370c69d9199da98822437633c806752f.setIcon(icon_65d050e8db53d3537f0545ccd39efc5d);
+            
+    
+            var circle_864e7211f8dcc310472c0cd54f9a905f = L.circle(
+                [20.495085967138486, 74.62066054760207],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_bc54a7f54b2259168289bec53ad8ff1c = L.marker(
+                [22.016326483019437, 73.03038620754975],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_3f6affecc15269f66b65137a62f5c54d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_88ac125547a7a3868e7bda4e25dc7454 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5dd05574d6ec9c19fda80dbbb7645dc2 = $(`<div id="html_5dd05574d6ec9c19fda80dbbb7645dc2" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #37</b><br>Lat: 22.0163, Lon: 73.0304</div>`)[0];
+                popup_88ac125547a7a3868e7bda4e25dc7454.setContent(html_5dd05574d6ec9c19fda80dbbb7645dc2);
+            
+        
+
+        marker_bc54a7f54b2259168289bec53ad8ff1c.bindPopup(popup_88ac125547a7a3868e7bda4e25dc7454)
+        ;
+
+        
+    
+    
+                marker_bc54a7f54b2259168289bec53ad8ff1c.setIcon(icon_3f6affecc15269f66b65137a62f5c54d);
+            
+    
+            var circle_008e0f0a01ba112d6f9f22dbf20bcb42 = L.circle(
+                [22.016326483019437, 73.03038620754975],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_a419de66ecbe46bdd5e6d671e3a6a81f = L.marker(
+                [23.15106948460235, 76.12146377148919],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_d7b87c4681199d1ae5f04e6c722f6b58 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_025ec0e9109e08c3fdb6bd29de9baa71 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2cae757412e5e1a7e8486d4b4a415bb0 = $(`<div id="html_2cae757412e5e1a7e8486d4b4a415bb0" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #38</b><br>Lat: 23.1511, Lon: 76.1215</div>`)[0];
+                popup_025ec0e9109e08c3fdb6bd29de9baa71.setContent(html_2cae757412e5e1a7e8486d4b4a415bb0);
+            
+        
+
+        marker_a419de66ecbe46bdd5e6d671e3a6a81f.bindPopup(popup_025ec0e9109e08c3fdb6bd29de9baa71)
+        ;
+
+        
+    
+    
+                marker_a419de66ecbe46bdd5e6d671e3a6a81f.setIcon(icon_d7b87c4681199d1ae5f04e6c722f6b58);
+            
+    
+            var circle_74596da1d453c4ea5d81bab00eb7033d = L.circle(
+                [23.15106948460235, 76.12146377148919],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_b179b85391463fc5937eef3c0c8fbacf = L.marker(
+                [16.898280640244074, 81.78740564912073],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_c3ae489600892d0a6f50261973f5965a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_572ba0966a98446c5f14a7f78b9a1cec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f580af7d844681e20dc3bc9e4fc46837 = $(`<div id="html_f580af7d844681e20dc3bc9e4fc46837" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #39</b><br>Lat: 16.8983, Lon: 81.7874</div>`)[0];
+                popup_572ba0966a98446c5f14a7f78b9a1cec.setContent(html_f580af7d844681e20dc3bc9e4fc46837);
+            
+        
+
+        marker_b179b85391463fc5937eef3c0c8fbacf.bindPopup(popup_572ba0966a98446c5f14a7f78b9a1cec)
+        ;
+
+        
+    
+    
+                marker_b179b85391463fc5937eef3c0c8fbacf.setIcon(icon_c3ae489600892d0a6f50261973f5965a);
+            
+    
+            var circle_72ea08aad335d63586ca033777f4bc4e = L.circle(
+                [16.898280640244074, 81.78740564912073],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_14f6f1a7cc5b6d2964e92b39b5046699 = L.marker(
+                [21.128675052544686, 79.03601625086468],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_f7b9960484fb8729454cf0fb663d692a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d7a73adffd24b56b579701f1ad321f76 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_19be5577b12a72e2eec3f6a6e5a943a1 = $(`<div id="html_19be5577b12a72e2eec3f6a6e5a943a1" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #40</b><br>Lat: 21.1287, Lon: 79.0360</div>`)[0];
+                popup_d7a73adffd24b56b579701f1ad321f76.setContent(html_19be5577b12a72e2eec3f6a6e5a943a1);
+            
+        
+
+        marker_14f6f1a7cc5b6d2964e92b39b5046699.bindPopup(popup_d7a73adffd24b56b579701f1ad321f76)
+        ;
+
+        
+    
+    
+                marker_14f6f1a7cc5b6d2964e92b39b5046699.setIcon(icon_f7b9960484fb8729454cf0fb663d692a);
+            
+    
+            var circle_e0415af0280761f1f4ab71980b454ddf = L.circle(
+                [21.128675052544686, 79.03601625086468],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_78e11aea627d7bd7df72a019e498f8d8 = L.marker(
+                [17.401228394463466, 78.63478531847132],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_28a593b1c6b874bf590c6f0ddb43ffdc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c0ad052fbbd36c4df94c606aa07081d3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fa71b7553536782e5165a45d7bd262dc = $(`<div id="html_fa71b7553536782e5165a45d7bd262dc" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #41</b><br>Lat: 17.4012, Lon: 78.6348</div>`)[0];
+                popup_c0ad052fbbd36c4df94c606aa07081d3.setContent(html_fa71b7553536782e5165a45d7bd262dc);
+            
+        
+
+        marker_78e11aea627d7bd7df72a019e498f8d8.bindPopup(popup_c0ad052fbbd36c4df94c606aa07081d3)
+        ;
+
+        
+    
+    
+                marker_78e11aea627d7bd7df72a019e498f8d8.setIcon(icon_28a593b1c6b874bf590c6f0ddb43ffdc);
+            
+    
+            var circle_adae53d9079037cfcb60d686d6ff89fd = L.circle(
+                [17.401228394463466, 78.63478531847132],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_e703cc673338cd4c40059fee29ee86e5 = L.marker(
+                [21.302831843470397, 81.9712951101028],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_ea4ab22cf015cd10e2305e07f4dc8858 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_333516442339369a82a1282d89129649 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6e4ec878d3195136c4808a56ac235e38 = $(`<div id="html_6e4ec878d3195136c4808a56ac235e38" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #42</b><br>Lat: 21.3028, Lon: 81.9713</div>`)[0];
+                popup_333516442339369a82a1282d89129649.setContent(html_6e4ec878d3195136c4808a56ac235e38);
+            
+        
+
+        marker_e703cc673338cd4c40059fee29ee86e5.bindPopup(popup_333516442339369a82a1282d89129649)
+        ;
+
+        
+    
+    
+                marker_e703cc673338cd4c40059fee29ee86e5.setIcon(icon_ea4ab22cf015cd10e2305e07f4dc8858);
+            
+    
+            var circle_95ec11d95c373c744701d777899be7b1 = L.circle(
+                [21.302831843470397, 81.9712951101028],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_58f63e84d89f3081947d87cde49101a1 = L.marker(
+                [21.7532177135538, 78.77039742486974],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_365c1d15a42a07431b723d2fb8d1d909 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7783d683f31bae6a65d5d5afeb961230 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e94790dabce559a894e738291554ef84 = $(`<div id="html_e94790dabce559a894e738291554ef84" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #43</b><br>Lat: 21.7532, Lon: 78.7704</div>`)[0];
+                popup_7783d683f31bae6a65d5d5afeb961230.setContent(html_e94790dabce559a894e738291554ef84);
+            
+        
+
+        marker_58f63e84d89f3081947d87cde49101a1.bindPopup(popup_7783d683f31bae6a65d5d5afeb961230)
+        ;
+
+        
+    
+    
+                marker_58f63e84d89f3081947d87cde49101a1.setIcon(icon_365c1d15a42a07431b723d2fb8d1d909);
+            
+    
+            var circle_d5121ab742201f27a37f3a268244708c = L.circle(
+                [21.7532177135538, 78.77039742486974],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_59dac641e9fd385425a96637c4115806 = L.marker(
+                [15.02621863896637, 77.62107333728825],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_1abdc378481edf39b30bca8a8afc6a01 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3dab97f3016dc5d6a6f32ffb516b01dd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_595a25889b5ffd792a9c7d998b02d872 = $(`<div id="html_595a25889b5ffd792a9c7d998b02d872" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #44</b><br>Lat: 15.0262, Lon: 77.6211</div>`)[0];
+                popup_3dab97f3016dc5d6a6f32ffb516b01dd.setContent(html_595a25889b5ffd792a9c7d998b02d872);
+            
+        
+
+        marker_59dac641e9fd385425a96637c4115806.bindPopup(popup_3dab97f3016dc5d6a6f32ffb516b01dd)
+        ;
+
+        
+    
+    
+                marker_59dac641e9fd385425a96637c4115806.setIcon(icon_1abdc378481edf39b30bca8a8afc6a01);
+            
+    
+            var circle_9f770f808ea7ebdb32ffe22e3b598f49 = L.circle(
+                [15.02621863896637, 77.62107333728825],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_03005ecded5190c99a1df2ef9ad87278 = L.marker(
+                [16.502320319413148, 80.94504322520264],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_f5379835b7a033f86c47210fe0573f8f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4d9cb089e7e7d1b079ac940cc0cf53da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_16e5eb3d114f3ee6392d875ddd5e6990 = $(`<div id="html_16e5eb3d114f3ee6392d875ddd5e6990" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #45</b><br>Lat: 16.5023, Lon: 80.9450</div>`)[0];
+                popup_4d9cb089e7e7d1b079ac940cc0cf53da.setContent(html_16e5eb3d114f3ee6392d875ddd5e6990);
+            
+        
+
+        marker_03005ecded5190c99a1df2ef9ad87278.bindPopup(popup_4d9cb089e7e7d1b079ac940cc0cf53da)
+        ;
+
+        
+    
+    
+                marker_03005ecded5190c99a1df2ef9ad87278.setIcon(icon_f5379835b7a033f86c47210fe0573f8f);
+            
+    
+            var circle_560bcb4debccb669d7f38630467737e6 = L.circle(
+                [16.502320319413148, 80.94504322520264],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_67300ddc9b29b15ce59c2aee9f99a222 = L.marker(
+                [23.139697640023225, 77.0829160555619],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_7dd27e0fd7430e4bce9e8165bd5c2f93 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0cd6b0cdb204355da2e3723db1c7e331 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e2c02f86d7ccf1ed84db590a080f54f8 = $(`<div id="html_e2c02f86d7ccf1ed84db590a080f54f8" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #46</b><br>Lat: 23.1397, Lon: 77.0829</div>`)[0];
+                popup_0cd6b0cdb204355da2e3723db1c7e331.setContent(html_e2c02f86d7ccf1ed84db590a080f54f8);
+            
+        
+
+        marker_67300ddc9b29b15ce59c2aee9f99a222.bindPopup(popup_0cd6b0cdb204355da2e3723db1c7e331)
+        ;
+
+        
+    
+    
+                marker_67300ddc9b29b15ce59c2aee9f99a222.setIcon(icon_7dd27e0fd7430e4bce9e8165bd5c2f93);
+            
+    
+            var circle_f5cb1c296ad514bce0f504c7bb7007ca = L.circle(
+                [23.139697640023225, 77.0829160555619],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_bccf37b2948924319cc2fc89ad4ebd09 = L.marker(
+                [17.81719990754546, 79.17053516619397],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_753a08e833b4e303683d0f0fdc28a7f0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8554ecf340cb698668469e57b577633f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_93f0899d8ea7c55dd7ca256f365cb5ac = $(`<div id="html_93f0899d8ea7c55dd7ca256f365cb5ac" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #47</b><br>Lat: 17.8172, Lon: 79.1705</div>`)[0];
+                popup_8554ecf340cb698668469e57b577633f.setContent(html_93f0899d8ea7c55dd7ca256f365cb5ac);
+            
+        
+
+        marker_bccf37b2948924319cc2fc89ad4ebd09.bindPopup(popup_8554ecf340cb698668469e57b577633f)
+        ;
+
+        
+    
+    
+                marker_bccf37b2948924319cc2fc89ad4ebd09.setIcon(icon_753a08e833b4e303683d0f0fdc28a7f0);
+            
+    
+            var circle_40e84a8a42e90b0c33a3f3530ba0fec3 = L.circle(
+                [17.81719990754546, 79.17053516619397],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_8fc609ded8632717b74db4e42017b38d = L.marker(
+                [21.665510501015767, 81.47517757219525],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_48ccafe8d688009882568cba86839ff2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dc763b9ae7208cf988f88f5bb6a8a30f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_62bf0b61d3d839f478a049cfa4aa0065 = $(`<div id="html_62bf0b61d3d839f478a049cfa4aa0065" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #48</b><br>Lat: 21.6655, Lon: 81.4752</div>`)[0];
+                popup_dc763b9ae7208cf988f88f5bb6a8a30f.setContent(html_62bf0b61d3d839f478a049cfa4aa0065);
+            
+        
+
+        marker_8fc609ded8632717b74db4e42017b38d.bindPopup(popup_dc763b9ae7208cf988f88f5bb6a8a30f)
+        ;
+
+        
+    
+    
+                marker_8fc609ded8632717b74db4e42017b38d.setIcon(icon_48ccafe8d688009882568cba86839ff2);
+            
+    
+            var circle_0ced6a07c419b5894fd1c6f3a5fb3454 = L.circle(
+                [21.665510501015767, 81.47517757219525],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_0d355fa5b9bbc13496389a41a7cd4ecf = L.marker(
+                [17.052979353775072, 81.32704568128624],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_9ad0cf1cd8166cea2db573b3b430509f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_99fad114bba0098f3fa1f8766b20ab7f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ce4ab14ab0842a0d1940d47d65edacb1 = $(`<div id="html_ce4ab14ab0842a0d1940d47d65edacb1" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #49</b><br>Lat: 17.0530, Lon: 81.3270</div>`)[0];
+                popup_99fad114bba0098f3fa1f8766b20ab7f.setContent(html_ce4ab14ab0842a0d1940d47d65edacb1);
+            
+        
+
+        marker_0d355fa5b9bbc13496389a41a7cd4ecf.bindPopup(popup_99fad114bba0098f3fa1f8766b20ab7f)
+        ;
+
+        
+    
+    
+                marker_0d355fa5b9bbc13496389a41a7cd4ecf.setIcon(icon_9ad0cf1cd8166cea2db573b3b430509f);
+            
+    
+            var circle_aa4e4744f070a8095dd0fa168dbd8081 = L.circle(
+                [17.052979353775072, 81.32704568128624],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_51d22bb62a6c7a8677edbbae142fcd47 = L.marker(
+                [20.776833281288646, 79.30483153359611],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_4464c85469391953f38895cb44abc4c8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bef5cc8f90563b10f63973d8f302c026 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e78d487b734e2c9f46a5ee341c58eb0c = $(`<div id="html_e78d487b734e2c9f46a5ee341c58eb0c" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #50</b><br>Lat: 20.7768, Lon: 79.3048</div>`)[0];
+                popup_bef5cc8f90563b10f63973d8f302c026.setContent(html_e78d487b734e2c9f46a5ee341c58eb0c);
+            
+        
+
+        marker_51d22bb62a6c7a8677edbbae142fcd47.bindPopup(popup_bef5cc8f90563b10f63973d8f302c026)
+        ;
+
+        
+    
+    
+                marker_51d22bb62a6c7a8677edbbae142fcd47.setIcon(icon_4464c85469391953f38895cb44abc4c8);
+            
+    
+            var circle_b74cd321948d667419349c07e5c78d08 = L.circle(
+                [20.776833281288646, 79.30483153359611],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_5881aae587ed5dc05ecd6b3dc203a1f9 = L.marker(
+                [21.091976873557293, 81.42852639252146],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_410cc216b18a3b72c8e4a4dcb74f1ee3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f91a8ce2f9f12d69ec0c9ff307d0d067 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_13d0f8eedd35a1d9bcc28f018647b149 = $(`<div id="html_13d0f8eedd35a1d9bcc28f018647b149" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #51</b><br>Lat: 21.0920, Lon: 81.4285</div>`)[0];
+                popup_f91a8ce2f9f12d69ec0c9ff307d0d067.setContent(html_13d0f8eedd35a1d9bcc28f018647b149);
+            
+        
+
+        marker_5881aae587ed5dc05ecd6b3dc203a1f9.bindPopup(popup_f91a8ce2f9f12d69ec0c9ff307d0d067)
+        ;
+
+        
+    
+    
+                marker_5881aae587ed5dc05ecd6b3dc203a1f9.setIcon(icon_410cc216b18a3b72c8e4a4dcb74f1ee3);
+            
+    
+            var circle_6d9c31a0673bb7fdb0feffa22de7aa77 = L.circle(
+                [21.091976873557293, 81.42852639252146],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_861b4bf18ba9bc3c2c6725d2152060e9 = L.marker(
+                [18.15727659025634, 78.23721153099754],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_f09b98df8ff9f1a8414236e17cd39c72 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8ec3f5a10289bc284bba50784b5cd4a4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ed63371a3b2395b5553e05b018a9387b = $(`<div id="html_ed63371a3b2395b5553e05b018a9387b" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #52</b><br>Lat: 18.1573, Lon: 78.2372</div>`)[0];
+                popup_8ec3f5a10289bc284bba50784b5cd4a4.setContent(html_ed63371a3b2395b5553e05b018a9387b);
+            
+        
+
+        marker_861b4bf18ba9bc3c2c6725d2152060e9.bindPopup(popup_8ec3f5a10289bc284bba50784b5cd4a4)
+        ;
+
+        
+    
+    
+                marker_861b4bf18ba9bc3c2c6725d2152060e9.setIcon(icon_f09b98df8ff9f1a8414236e17cd39c72);
+            
+    
+            var circle_0bc4f0afd633ac3c96f896a8556b824f = L.circle(
+                [18.15727659025634, 78.23721153099754],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_906a09c34175904538afe5f2c3dca44e = L.marker(
+                [22.641112851366614, 88.45015875952416],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_0120fd9346c1a4a14d55e403292f2d5a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eb43987fbe01fc7d94510a80304df2d2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bdf2247d781ecfca0859b834798b0d52 = $(`<div id="html_bdf2247d781ecfca0859b834798b0d52" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #53</b><br>Lat: 22.6411, Lon: 88.4502</div>`)[0];
+                popup_eb43987fbe01fc7d94510a80304df2d2.setContent(html_bdf2247d781ecfca0859b834798b0d52);
+            
+        
+
+        marker_906a09c34175904538afe5f2c3dca44e.bindPopup(popup_eb43987fbe01fc7d94510a80304df2d2)
+        ;
+
+        
+    
+    
+                marker_906a09c34175904538afe5f2c3dca44e.setIcon(icon_0120fd9346c1a4a14d55e403292f2d5a);
+            
+    
+            var circle_25ee4fab3115fbb45baede138f5b1166 = L.circle(
+                [22.641112851366614, 88.45015875952416],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_71f35f19898113b23c7e6e3dbbe60563 = L.marker(
+                [21.043743068277593, 85.01810938120838],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_92ac07a60718ce6db4035e6a9bc75f18 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1f76950d04e9ef13f283f3dfcd01309d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_46bc3cd340fdef77877ef3eaf20a0ee2 = $(`<div id="html_46bc3cd340fdef77877ef3eaf20a0ee2" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #54</b><br>Lat: 21.0437, Lon: 85.0181</div>`)[0];
+                popup_1f76950d04e9ef13f283f3dfcd01309d.setContent(html_46bc3cd340fdef77877ef3eaf20a0ee2);
+            
+        
+
+        marker_71f35f19898113b23c7e6e3dbbe60563.bindPopup(popup_1f76950d04e9ef13f283f3dfcd01309d)
+        ;
+
+        
+    
+    
+                marker_71f35f19898113b23c7e6e3dbbe60563.setIcon(icon_92ac07a60718ce6db4035e6a9bc75f18);
+            
+    
+            var circle_5985fcfd2d19cda4661aa76544c46d2a = L.circle(
+                [21.043743068277593, 85.01810938120838],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_3836d269da28f98fb0bee1911d1d5f0b = L.marker(
+                [23.077795902645644, 87.65281711621805],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_e9e150c30c1fba6b123d025c03c17a17 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0f7c9204ec7dca5cc0377bfb6c14d9ce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b8fccdb9834e73b29927228966195801 = $(`<div id="html_b8fccdb9834e73b29927228966195801" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #55</b><br>Lat: 23.0778, Lon: 87.6528</div>`)[0];
+                popup_0f7c9204ec7dca5cc0377bfb6c14d9ce.setContent(html_b8fccdb9834e73b29927228966195801);
+            
+        
+
+        marker_3836d269da28f98fb0bee1911d1d5f0b.bindPopup(popup_0f7c9204ec7dca5cc0377bfb6c14d9ce)
+        ;
+
+        
+    
+    
+                marker_3836d269da28f98fb0bee1911d1d5f0b.setIcon(icon_e9e150c30c1fba6b123d025c03c17a17);
+            
+    
+            var circle_a76e6d32df78a78e208d91a12ad8ad3b = L.circle(
+                [23.077795902645644, 87.65281711621805],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_e3b51df484ac405ad2a2a5d61204f9fd = L.marker(
+                [24.394327592342545, 84.63696384598575],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_bb5a5dab9f58824ad12afb72616fcb54 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3ecd318c0870f996e8b457566e8e2c7a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e04dc559b91f9c6799c9282e2ce76ee4 = $(`<div id="html_e04dc559b91f9c6799c9282e2ce76ee4" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #56</b><br>Lat: 24.3943, Lon: 84.6370</div>`)[0];
+                popup_3ecd318c0870f996e8b457566e8e2c7a.setContent(html_e04dc559b91f9c6799c9282e2ce76ee4);
+            
+        
+
+        marker_e3b51df484ac405ad2a2a5d61204f9fd.bindPopup(popup_3ecd318c0870f996e8b457566e8e2c7a)
+        ;
+
+        
+    
+    
+                marker_e3b51df484ac405ad2a2a5d61204f9fd.setIcon(icon_bb5a5dab9f58824ad12afb72616fcb54);
+            
+    
+            var circle_b5e27ac87330c8bafc307c348fce4071 = L.circle(
+                [24.394327592342545, 84.63696384598575],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_59dd9085657074a0a256fdd62a58a4dd = L.marker(
+                [20.39892867151269, 84.62079223734735],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_f1fd59c5ad5ea0e10e94854c2400fce4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d7f7339b765259e08f44ae5b67d42c26 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_236c182b66cf0a96cc956a7dfd61105d = $(`<div id="html_236c182b66cf0a96cc956a7dfd61105d" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #57</b><br>Lat: 20.3989, Lon: 84.6208</div>`)[0];
+                popup_d7f7339b765259e08f44ae5b67d42c26.setContent(html_236c182b66cf0a96cc956a7dfd61105d);
+            
+        
+
+        marker_59dd9085657074a0a256fdd62a58a4dd.bindPopup(popup_d7f7339b765259e08f44ae5b67d42c26)
+        ;
+
+        
+    
+    
+                marker_59dd9085657074a0a256fdd62a58a4dd.setIcon(icon_f1fd59c5ad5ea0e10e94854c2400fce4);
+            
+    
+            var circle_bb36d802f9dbe948aff19340b0191a89 = L.circle(
+                [20.39892867151269, 84.62079223734735],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_7b5833209204ff01ad461ebba82576b1 = L.marker(
+                [23.8148539, 86.7561219],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_c785f52d36a80a4435687e0a9e5cf6b2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5fdb59081dcd571f98a502298b12847e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_87f2bac50d94432bda8be29b7ddd297e = $(`<div id="html_87f2bac50d94432bda8be29b7ddd297e" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #58</b><br>Lat: 23.8149, Lon: 86.7561</div>`)[0];
+                popup_5fdb59081dcd571f98a502298b12847e.setContent(html_87f2bac50d94432bda8be29b7ddd297e);
+            
+        
+
+        marker_7b5833209204ff01ad461ebba82576b1.bindPopup(popup_5fdb59081dcd571f98a502298b12847e)
+        ;
+
+        
+    
+    
+                marker_7b5833209204ff01ad461ebba82576b1.setIcon(icon_c785f52d36a80a4435687e0a9e5cf6b2);
+            
+    
+            var circle_6313b9e1c565ae47e5cc8f15d25dc960 = L.circle(
+                [23.8148539, 86.7561219],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_7b3d72c8bbc473bf814ad3529d39ae7a = L.marker(
+                [23.409768420316034, 88.16880749443742],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_f155e601b52d5df2e74e468c89285654 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5d4deea41e5e43645224da206b2ce5b1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb809fdf186fbd75b706372f74813df9 = $(`<div id="html_bb809fdf186fbd75b706372f74813df9" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #59</b><br>Lat: 23.4098, Lon: 88.1688</div>`)[0];
+                popup_5d4deea41e5e43645224da206b2ce5b1.setContent(html_bb809fdf186fbd75b706372f74813df9);
+            
+        
+
+        marker_7b3d72c8bbc473bf814ad3529d39ae7a.bindPopup(popup_5d4deea41e5e43645224da206b2ce5b1)
+        ;
+
+        
+    
+    
+                marker_7b3d72c8bbc473bf814ad3529d39ae7a.setIcon(icon_f155e601b52d5df2e74e468c89285654);
+            
+    
+            var circle_a69dd604f6bfee62460ce3d5b22ee507 = L.circle(
+                [23.409768420316034, 88.16880749443742],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_a0eb1fa73550ea18a1a0ad6942610348 = L.marker(
+                [20.588670689269176, 85.11184046772551],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_0269437c75f60e2576478910d3883526 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3aa8b975c45585d873bc1799c8260bb9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5aace9b67ef49cb9163aef0f1aa9f76b = $(`<div id="html_5aace9b67ef49cb9163aef0f1aa9f76b" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #60</b><br>Lat: 20.5887, Lon: 85.1118</div>`)[0];
+                popup_3aa8b975c45585d873bc1799c8260bb9.setContent(html_5aace9b67ef49cb9163aef0f1aa9f76b);
+            
+        
+
+        marker_a0eb1fa73550ea18a1a0ad6942610348.bindPopup(popup_3aa8b975c45585d873bc1799c8260bb9)
+        ;
+
+        
+    
+    
+                marker_a0eb1fa73550ea18a1a0ad6942610348.setIcon(icon_0269437c75f60e2576478910d3883526);
+            
+    
+            var circle_a11546c55f5477991c1383202dbb6de6 = L.circle(
+                [20.588670689269176, 85.11184046772551],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_44b99bcabaa7a13fbae200f87bbd4657 = L.marker(
+                [22.46641614291793, 87.78476518081561],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_2b0f47cbb56f5e63d69bea5e3c4db7a0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_01b0a50a42474018fafa42fbbe87871d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd42331c12db20574174e88539d5a877 = $(`<div id="html_fd42331c12db20574174e88539d5a877" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #61</b><br>Lat: 22.4664, Lon: 87.7848</div>`)[0];
+                popup_01b0a50a42474018fafa42fbbe87871d.setContent(html_fd42331c12db20574174e88539d5a877);
+            
+        
+
+        marker_44b99bcabaa7a13fbae200f87bbd4657.bindPopup(popup_01b0a50a42474018fafa42fbbe87871d)
+        ;
+
+        
+    
+    
+                marker_44b99bcabaa7a13fbae200f87bbd4657.setIcon(icon_2b0f47cbb56f5e63d69bea5e3c4db7a0);
+            
+    
+            var circle_4d131f64be7fd87c9bdd6f9b4b38ff8e = L.circle(
+                [22.46641614291793, 87.78476518081561],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_74654e8f945cf7b397c64473442823f8 = L.marker(
+                [20.024050350657028, 85.4584049743042],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_6f3b1e7f15d713419daf8d6b2bdd2464 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e18e193f59d285d501d970697b034fd9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9aaceb7474dbec40f98dc51b897f6f21 = $(`<div id="html_9aaceb7474dbec40f98dc51b897f6f21" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #62</b><br>Lat: 20.0241, Lon: 85.4584</div>`)[0];
+                popup_e18e193f59d285d501d970697b034fd9.setContent(html_9aaceb7474dbec40f98dc51b897f6f21);
+            
+        
+
+        marker_74654e8f945cf7b397c64473442823f8.bindPopup(popup_e18e193f59d285d501d970697b034fd9)
+        ;
+
+        
+    
+    
+                marker_74654e8f945cf7b397c64473442823f8.setIcon(icon_6f3b1e7f15d713419daf8d6b2bdd2464);
+            
+    
+            var circle_3be14b126b8466d329a5d5c5c66cbc3b = L.circle(
+                [20.024050350657028, 85.4584049743042],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_1e2dff46efcb9b4360bb867f85c46ed0 = L.marker(
+                [22.80796852651634, 88.10831466431533],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_bba1425371d422e2af0cd532fca09284 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a36de6ca8e7cf6e6be9c5f0a2be05b81 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8da80479942a08db90f88da767ee3e3d = $(`<div id="html_8da80479942a08db90f88da767ee3e3d" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #63</b><br>Lat: 22.8080, Lon: 88.1083</div>`)[0];
+                popup_a36de6ca8e7cf6e6be9c5f0a2be05b81.setContent(html_8da80479942a08db90f88da767ee3e3d);
+            
+        
+
+        marker_1e2dff46efcb9b4360bb867f85c46ed0.bindPopup(popup_a36de6ca8e7cf6e6be9c5f0a2be05b81)
+        ;
+
+        
+    
+    
+                marker_1e2dff46efcb9b4360bb867f85c46ed0.setIcon(icon_bba1425371d422e2af0cd532fca09284);
+            
+    
+            var circle_ea415db1c6ebd695af03aac2c9a5a482 = L.circle(
+                [22.80796852651634, 88.10831466431533],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_282520d6c7f937e2a66b9000e722e8a2 = L.marker(
+                [20.694379188461223, 84.3017383232697],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_457ff56afee51173c6411830aeaa0314 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fac839d7d1b8e7438ecbaddabf1a3a26 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ab0ebb0cfa6f6b9f3ce2c632fa6068e5 = $(`<div id="html_ab0ebb0cfa6f6b9f3ce2c632fa6068e5" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #64</b><br>Lat: 20.6944, Lon: 84.3017</div>`)[0];
+                popup_fac839d7d1b8e7438ecbaddabf1a3a26.setContent(html_ab0ebb0cfa6f6b9f3ce2c632fa6068e5);
+            
+        
+
+        marker_282520d6c7f937e2a66b9000e722e8a2.bindPopup(popup_fac839d7d1b8e7438ecbaddabf1a3a26)
+        ;
+
+        
+    
+    
+                marker_282520d6c7f937e2a66b9000e722e8a2.setIcon(icon_457ff56afee51173c6411830aeaa0314);
+            
+    
+            var circle_53a01c0b8e00426523e0f3b71621abc0 = L.circle(
+                [20.694379188461223, 84.3017383232697],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_329c5d7a3b71e11a7232df44f8b9fc9f = L.marker(
+                [9.132876551161687, 76.63076882861773],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_c974c87d13926fea973be293c7d8c5c9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8b6448ff273e9ad126e1c962f77f1f84 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_66853e1f994c8a37e5d862e2ad6d0e76 = $(`<div id="html_66853e1f994c8a37e5d862e2ad6d0e76" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #65</b><br>Lat: 9.1329, Lon: 76.6308</div>`)[0];
+                popup_8b6448ff273e9ad126e1c962f77f1f84.setContent(html_66853e1f994c8a37e5d862e2ad6d0e76);
+            
+        
+
+        marker_329c5d7a3b71e11a7232df44f8b9fc9f.bindPopup(popup_8b6448ff273e9ad126e1c962f77f1f84)
+        ;
+
+        
+    
+    
+                marker_329c5d7a3b71e11a7232df44f8b9fc9f.setIcon(icon_c974c87d13926fea973be293c7d8c5c9);
+            
+    
+            var circle_0554413222ee527da43071b996241b63 = L.circle(
+                [9.132876551161687, 76.63076882861773],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_13425b94df8adff35c255850ba39d130 = L.marker(
+                [9.662963642701042, 76.65177273002746],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_9823f36dd49fbca239f7289233106a10 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8b40acf53e8d0375d5c23191cc1dca7c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c49c2309677739cc5d3d253d393214a2 = $(`<div id="html_c49c2309677739cc5d3d253d393214a2" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #66</b><br>Lat: 9.6630, Lon: 76.6518</div>`)[0];
+                popup_8b40acf53e8d0375d5c23191cc1dca7c.setContent(html_c49c2309677739cc5d3d253d393214a2);
+            
+        
+
+        marker_13425b94df8adff35c255850ba39d130.bindPopup(popup_8b40acf53e8d0375d5c23191cc1dca7c)
+        ;
+
+        
+    
+    
+                marker_13425b94df8adff35c255850ba39d130.setIcon(icon_9823f36dd49fbca239f7289233106a10);
+            
+    
+            var circle_13e57374df4ce8c82eb520b8fe7a9c79 = L.circle(
+                [9.662963642701042, 76.65177273002746],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_d4b07c82db80f7eeb0b62daadf02f4eb = L.marker(
+                [12.3921413672507, 78.46647044303384],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_3d77eef7648f9a387d48ac82278d7986 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_176b9101818d9823a45607de293e5a24 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_53b80d1889b595d235532bf540c7f584 = $(`<div id="html_53b80d1889b595d235532bf540c7f584" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #67</b><br>Lat: 12.3921, Lon: 78.4665</div>`)[0];
+                popup_176b9101818d9823a45607de293e5a24.setContent(html_53b80d1889b595d235532bf540c7f584);
+            
+        
+
+        marker_d4b07c82db80f7eeb0b62daadf02f4eb.bindPopup(popup_176b9101818d9823a45607de293e5a24)
+        ;
+
+        
+    
+    
+                marker_d4b07c82db80f7eeb0b62daadf02f4eb.setIcon(icon_3d77eef7648f9a387d48ac82278d7986);
+            
+    
+            var circle_c7463f88f29a857cb3c352d35b274970 = L.circle(
+                [12.3921413672507, 78.46647044303384],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_c40bb1c2be05b2b90ed0c7ff4cde7ea8 = L.marker(
+                [12.088160210852262, 75.31524965970763],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_af3a9d31eea5c8af1a4975df7b58a5d8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_91846ce254dd4086e1ea8abd8c943ad6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ea24fe4591aa12854e843566df1d0641 = $(`<div id="html_ea24fe4591aa12854e843566df1d0641" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #68</b><br>Lat: 12.0882, Lon: 75.3152</div>`)[0];
+                popup_91846ce254dd4086e1ea8abd8c943ad6.setContent(html_ea24fe4591aa12854e843566df1d0641);
+            
+        
+
+        marker_c40bb1c2be05b2b90ed0c7ff4cde7ea8.bindPopup(popup_91846ce254dd4086e1ea8abd8c943ad6)
+        ;
+
+        
+    
+    
+                marker_c40bb1c2be05b2b90ed0c7ff4cde7ea8.setIcon(icon_af3a9d31eea5c8af1a4975df7b58a5d8);
+            
+    
+            var circle_46026573ff26242141702f74539b4c23 = L.circle(
+                [12.088160210852262, 75.31524965970763],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_c064e01b7047504b8aefe90bc3c1a1ab = L.marker(
+                [10.67180460054868, 76.15507943323051],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_12e15cbfcb12d386ce3ede03c0def653 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_04d7756f0300e31a9982cd707b36caa1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6be199381ab968ac5e86510b4b251ea4 = $(`<div id="html_6be199381ab968ac5e86510b4b251ea4" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #69</b><br>Lat: 10.6718, Lon: 76.1551</div>`)[0];
+                popup_04d7756f0300e31a9982cd707b36caa1.setContent(html_6be199381ab968ac5e86510b4b251ea4);
+            
+        
+
+        marker_c064e01b7047504b8aefe90bc3c1a1ab.bindPopup(popup_04d7756f0300e31a9982cd707b36caa1)
+        ;
+
+        
+    
+    
+                marker_c064e01b7047504b8aefe90bc3c1a1ab.setIcon(icon_12e15cbfcb12d386ce3ede03c0def653);
+            
+    
+            var circle_482efd2744250198a2a120e9dca0806c = L.circle(
+                [10.67180460054868, 76.15507943323051],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_0a43c01b1385a8fd71740c3057b6ed20 = L.marker(
+                [12.770582734322861, 77.02312348791001],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_89975617cdceb55a3382492d0c931da9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5937ad4c3155adb25f9ece9384c701b4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0931d9538cef17585c2761a73686befb = $(`<div id="html_0931d9538cef17585c2761a73686befb" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #70</b><br>Lat: 12.7706, Lon: 77.0231</div>`)[0];
+                popup_5937ad4c3155adb25f9ece9384c701b4.setContent(html_0931d9538cef17585c2761a73686befb);
+            
+        
+
+        marker_0a43c01b1385a8fd71740c3057b6ed20.bindPopup(popup_5937ad4c3155adb25f9ece9384c701b4)
+        ;
+
+        
+    
+    
+                marker_0a43c01b1385a8fd71740c3057b6ed20.setIcon(icon_89975617cdceb55a3382492d0c931da9);
+            
+    
+            var circle_87a1e627479b37e23d98998f331f8cc5 = L.circle(
+                [12.770582734322861, 77.02312348791001],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_2beb6d590ecfbd5d5e9221c3230fad88 = L.marker(
+                [13.043345984325276, 80.17675412916708],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_fbd5be970534a69d50225fbe080b2928 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3f5c158c3a4360c91d353d9e62d96f3b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_74c31762d4e0ce0749fd7bde67233a6a = $(`<div id="html_74c31762d4e0ce0749fd7bde67233a6a" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #71</b><br>Lat: 13.0433, Lon: 80.1768</div>`)[0];
+                popup_3f5c158c3a4360c91d353d9e62d96f3b.setContent(html_74c31762d4e0ce0749fd7bde67233a6a);
+            
+        
+
+        marker_2beb6d590ecfbd5d5e9221c3230fad88.bindPopup(popup_3f5c158c3a4360c91d353d9e62d96f3b)
+        ;
+
+        
+    
+    
+                marker_2beb6d590ecfbd5d5e9221c3230fad88.setIcon(icon_fbd5be970534a69d50225fbe080b2928);
+            
+    
+            var circle_d284a8462c0f5d27ab9f6221aa40d1a8 = L.circle(
+                [13.043345984325276, 80.17675412916708],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_17c97e287ba8defcfa075f8c50067082 = L.marker(
+                [10.685010077204026, 79.00192905160421],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_c3a79e630b5fc7ab698ff5f09d9f6d9c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e829bb8e15d8b979de07ad05bebaf603 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_92751f004212329a21f0e9cb2901b95d = $(`<div id="html_92751f004212329a21f0e9cb2901b95d" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #72</b><br>Lat: 10.6850, Lon: 79.0019</div>`)[0];
+                popup_e829bb8e15d8b979de07ad05bebaf603.setContent(html_92751f004212329a21f0e9cb2901b95d);
+            
+        
+
+        marker_17c97e287ba8defcfa075f8c50067082.bindPopup(popup_e829bb8e15d8b979de07ad05bebaf603)
+        ;
+
+        
+    
+    
+                marker_17c97e287ba8defcfa075f8c50067082.setIcon(icon_c3a79e630b5fc7ab698ff5f09d9f6d9c);
+            
+    
+            var circle_01bb146bbbdb244e4f2688dc61c20741 = L.circle(
+                [10.685010077204026, 79.00192905160421],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_912d42e35ca86cfe5d944ee111bd4e4a = L.marker(
+                [10.07762393091551, 76.34653331372424],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_718885f6a120b00d8b9b303a1d958fa7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0b08e63f14499ead73bf9ee781819ebf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_639276d86109181787a68c22b2612f6b = $(`<div id="html_639276d86109181787a68c22b2612f6b" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #73</b><br>Lat: 10.0776, Lon: 76.3465</div>`)[0];
+                popup_0b08e63f14499ead73bf9ee781819ebf.setContent(html_639276d86109181787a68c22b2612f6b);
+            
+        
+
+        marker_912d42e35ca86cfe5d944ee111bd4e4a.bindPopup(popup_0b08e63f14499ead73bf9ee781819ebf)
+        ;
+
+        
+    
+    
+                marker_912d42e35ca86cfe5d944ee111bd4e4a.setIcon(icon_718885f6a120b00d8b9b303a1d958fa7);
+            
+    
+            var circle_db3de7d0f17cc0a782eba5edc6fb0d55 = L.circle(
+                [10.07762393091551, 76.34653331372424],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_e898df1aeae0fe86e9ab0005a655ab43 = L.marker(
+                [10.782244786823846, 76.65494448127242],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_7459f646900e13287999146a5f4239f6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_795960f3298f1ac37e1af1dd184d0f3e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c2955f057594a86a4f41c963b63561b2 = $(`<div id="html_c2955f057594a86a4f41c963b63561b2" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #74</b><br>Lat: 10.7822, Lon: 76.6549</div>`)[0];
+                popup_795960f3298f1ac37e1af1dd184d0f3e.setContent(html_c2955f057594a86a4f41c963b63561b2);
+            
+        
+
+        marker_e898df1aeae0fe86e9ab0005a655ab43.bindPopup(popup_795960f3298f1ac37e1af1dd184d0f3e)
+        ;
+
+        
+    
+    
+                marker_e898df1aeae0fe86e9ab0005a655ab43.setIcon(icon_7459f646900e13287999146a5f4239f6);
+            
+    
+            var circle_d90ab9e749d737867b9f98b4d2fe3e7b = L.circle(
+                [10.782244786823846, 76.65494448127242],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_fa886208081258ec869c319201e6fd4a = L.marker(
+                [11.336425008277947, 77.4926459208911],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_100d7bea474e5799266136ef56a01c1d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ce969df5593a190ee5f4f74bfc1db785 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e420bcde5aa99b806a0d0d949e4462ee = $(`<div id="html_e420bcde5aa99b806a0d0d949e4462ee" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #75</b><br>Lat: 11.3364, Lon: 77.4926</div>`)[0];
+                popup_ce969df5593a190ee5f4f74bfc1db785.setContent(html_e420bcde5aa99b806a0d0d949e4462ee);
+            
+        
+
+        marker_fa886208081258ec869c319201e6fd4a.bindPopup(popup_ce969df5593a190ee5f4f74bfc1db785)
+        ;
+
+        
+    
+    
+                marker_fa886208081258ec869c319201e6fd4a.setIcon(icon_100d7bea474e5799266136ef56a01c1d);
+            
+    
+            var circle_1ae2938f868c1881d3f06820b4938083 = L.circle(
+                [11.336425008277947, 77.4926459208911],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_436bfba57f488e5f2f9183369042e29b = L.marker(
+                [8.582488212298154, 76.95791604131213],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_ede478c353e4a6fadc53362667c9195a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b213087c971c3e019c8c436798bbbdce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b4bf870185eae70e2f329709deaef14c = $(`<div id="html_b4bf870185eae70e2f329709deaef14c" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #76</b><br>Lat: 8.5825, Lon: 76.9579</div>`)[0];
+                popup_b213087c971c3e019c8c436798bbbdce.setContent(html_b4bf870185eae70e2f329709deaef14c);
+            
+        
+
+        marker_436bfba57f488e5f2f9183369042e29b.bindPopup(popup_b213087c971c3e019c8c436798bbbdce)
+        ;
+
+        
+    
+    
+                marker_436bfba57f488e5f2f9183369042e29b.setIcon(icon_ede478c353e4a6fadc53362667c9195a);
+            
+    
+            var circle_e7904a877f44e1ce034241e058edb322 = L.circle(
+                [8.582488212298154, 76.95791604131213],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_f5abe23b6e9f80edc7f7061ca04d7c08 = L.marker(
+                [11.691740194488986, 78.78143124062612],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_6908c73bfa6238e52756bef3a5a02f15 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c378bd0a46c93a776559f09af5d89647 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7b8426f6f375b7fcaa39a3bcddd1f377 = $(`<div id="html_7b8426f6f375b7fcaa39a3bcddd1f377" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #77</b><br>Lat: 11.6917, Lon: 78.7814</div>`)[0];
+                popup_c378bd0a46c93a776559f09af5d89647.setContent(html_7b8426f6f375b7fcaa39a3bcddd1f377);
+            
+        
+
+        marker_f5abe23b6e9f80edc7f7061ca04d7c08.bindPopup(popup_c378bd0a46c93a776559f09af5d89647)
+        ;
+
+        
+    
+    
+                marker_f5abe23b6e9f80edc7f7061ca04d7c08.setIcon(icon_6908c73bfa6238e52756bef3a5a02f15);
+            
+    
+            var circle_f04682110597fd5e77f264bd222bc723 = L.circle(
+                [11.691740194488986, 78.78143124062612],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_8f6ed05d5c0eecbc2bb6a56515de6cc4 = L.marker(
+                [11.33762867972937, 75.97419691963398],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_93d8e2e71399f1457890478c582dbf11 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_64e74b92624ff561868bc67019405ea0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c96b6de5728e5800d8c638ccfa8132b2 = $(`<div id="html_c96b6de5728e5800d8c638ccfa8132b2" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #78</b><br>Lat: 11.3376, Lon: 75.9742</div>`)[0];
+                popup_64e74b92624ff561868bc67019405ea0.setContent(html_c96b6de5728e5800d8c638ccfa8132b2);
+            
+        
+
+        marker_8f6ed05d5c0eecbc2bb6a56515de6cc4.bindPopup(popup_64e74b92624ff561868bc67019405ea0)
+        ;
+
+        
+    
+    
+                marker_8f6ed05d5c0eecbc2bb6a56515de6cc4.setIcon(icon_93d8e2e71399f1457890478c582dbf11);
+            
+    
+            var circle_3049fb097a0b31d0d5c4df57cff78e34 = L.circle(
+                [11.33762867972937, 75.97419691963398],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_84d1376bc57b60a65f9e73ea80c3e0a4 = L.marker(
+                [26.191795457646943, 91.56769837949184],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_01ef84d44b72f54ba850c2a98912f603 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c62aa19ef51e0b5138c7d321a3fad69f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c01d74484804e3195687c7e9f87ce7ce = $(`<div id="html_c01d74484804e3195687c7e9f87ce7ce" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #79</b><br>Lat: 26.1918, Lon: 91.5677</div>`)[0];
+                popup_c62aa19ef51e0b5138c7d321a3fad69f.setContent(html_c01d74484804e3195687c7e9f87ce7ce);
+            
+        
+
+        marker_84d1376bc57b60a65f9e73ea80c3e0a4.bindPopup(popup_c62aa19ef51e0b5138c7d321a3fad69f)
+        ;
+
+        
+    
+    
+                marker_84d1376bc57b60a65f9e73ea80c3e0a4.setIcon(icon_01ef84d44b72f54ba850c2a98912f603);
+            
+    
+            var circle_c708f612f5e27a3b7d47af498070c425 = L.circle(
+                [26.191795457646943, 91.56769837949184],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var marker_b951fe63492c5deded7907c0d0804d2e = L.marker(
+                [25.967040358438187, 92.36032733242355],
+                {
+}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+    
+            var icon_ea3a64703fbb7dc22e5c27beab982b8d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_844ea924dfc0c9184a6d54f651f7052c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd2d41d3fe2d2addcc534113913821b6 = $(`<div id="html_fd2d41d3fe2d2addcc534113913821b6" style="width: 100.0%; height: 100.0%;"><b>⚡ National Strategic Hub #80</b><br>Lat: 25.9670, Lon: 92.3603</div>`)[0];
+                popup_844ea924dfc0c9184a6d54f651f7052c.setContent(html_fd2d41d3fe2d2addcc534113913821b6);
+            
+        
+
+        marker_b951fe63492c5deded7907c0d0804d2e.bindPopup(popup_844ea924dfc0c9184a6d54f651f7052c)
+        ;
+
+        
+    
+    
+                marker_b951fe63492c5deded7907c0d0804d2e.setIcon(icon_ea3a64703fbb7dc22e5c27beab982b8d);
+            
+    
+            var circle_ebd511b6c88cabfa09d4a560999fc37e = L.circle(
+                [25.967040358438187, 92.36032733242355],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": "4, 4", "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.06, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25000, "stroke": true, "weight": 1.2}
+            ).addTo(map_128e5064d6879f910412c16645144761);
+        
+</script>
+</html>
